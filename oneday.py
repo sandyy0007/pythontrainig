@@ -59,9 +59,11 @@ stock_prices.clear()
 print(stock_prices)
 
 
-
 data = input("Enter a string: ")
+
 words = data.split()
-print("Total number of words in the string: ", len(words))
-for i in words:
+
+print("Total number of words:", len(words))
+
+for i in set(words):
     print(i, "=", words.count(i))
