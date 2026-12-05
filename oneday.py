@@ -9,5 +9,30 @@ print("My name is " + student["name"] +
       " and my branch is " + student["branch"])
 
 i = 10
+j=5
 i += 1
+print(i) 
+i = 10
+j=5
+i+=j
+print(i)
+i = 10
+j=5
+i-=j
+print(i)
+i = 10
+j=5
+i*=j
+print(i)
+i = 14
+j=5
+i/=j   
+print(i)
+i = 10
+j=5 
+i**=j
+print(i)
+i = 14
+j=5
+i//=j
 print(i)
